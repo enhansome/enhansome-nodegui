@@ -16,7 +16,7 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2023-11-03T01:50:26Z",
-            "open_issues": 54,
+            "open_issues": 53,
             "owner": "nodegui",
             "repo": "react-nodegui",
             "stars": 6175,
@@ -140,7 +140,7 @@
             "open_issues": 434,
             "owner": "team-spotube",
             "repo": "spotube",
-            "stars": 51037,
+            "stars": 51048,
             "topics": [
               "android",
               "android-client",
@@ -258,7 +258,7 @@
                 "open_issues": 100,
                 "owner": "nodegui",
                 "repo": "nodegui",
-                "stars": 9235,
+                "stars": 9234,
                 "topics": [
                   "cross-platform",
                   "desktop",
@@ -690,7 +690,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T14:30:00.021Z",
+    "last_updated": "2026-11-30T17:20:37.905Z",
     "original_repository_info": {
       "archived": false,
       "description": "Useful resources for creating apps with NodeGui ",
