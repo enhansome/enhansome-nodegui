@@ -136,11 +136,11 @@
             "id": 338719962,
             "language": "Kotlin",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-26T09:18:59Z",
-            "open_issues": 434,
+            "last_commit": "2026-12-01T08:58:44Z",
+            "open_issues": 436,
             "owner": "team-spotube",
             "repo": "spotube",
-            "stars": 51048,
+            "stars": 51074,
             "topics": [
               "android",
               "android-client",
@@ -171,8 +171,8 @@
             "id": 243625477,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-10-31T10:40:25Z",
-            "open_issues": 30,
+            "last_commit": "2026-12-01T20:07:24Z",
+            "open_issues": 31,
             "owner": "mysteriumnetwork",
             "repo": "mysterium-vpn-desktop",
             "stars": 230,
@@ -690,7 +690,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T17:20:37.905Z",
+    "last_updated": "2026-12-02T00:14:00.011Z",
     "original_repository_info": {
       "archived": false,
       "description": "Useful resources for creating apps with NodeGui ",
