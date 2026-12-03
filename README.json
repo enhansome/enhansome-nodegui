@@ -137,10 +137,10 @@
             "language": "Kotlin",
             "license": "AGPL-3.0",
             "last_commit": "2026-12-01T08:58:44Z",
-            "open_issues": 436,
+            "open_issues": 438,
             "owner": "team-spotube",
             "repo": "spotube",
-            "stars": 51074,
+            "stars": 51108,
             "topics": [
               "android",
               "android-client",
@@ -690,7 +690,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T00:14:00.011Z",
+    "last_updated": "2026-12-03T05:30:19.249Z",
     "original_repository_info": {
       "archived": false,
       "description": "Useful resources for creating apps with NodeGui ",
